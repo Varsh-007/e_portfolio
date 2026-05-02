@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varshini K | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements for aesthetics -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">VK</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Varshini K</span>
+            </h1>
+            <h2 class="hero-subtitle">
+                B.Tech, Information Technology
+            </h2>
+            <p class="hero-tagline">
+                Blending innovation and problem-solving through technology.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education & About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Education <span class="dot">.</span></h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>SRM IST-Ramapuram</h3>
+                        <span class="date">2027</span>
+                        <p class="degree">B.Tech - Information Technology</p>
+                        <p class="score">CGPA - 9.12/10</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Kola Saraswathi Vaishnav Senior Secondary School</h3>
+                        <span class="date">2023</span>
+                        <p class="degree">Class XII - CBSE - MPC</p>
+                        <p class="score">Percentage - 80.8%</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Kola Saraswathi Vaishnav Senior Secondary School</h3>
+                        <span class="date">2021</span>
+                        <p class="degree">Class X - CBSE</p>
+                        <p class="score">Percentage - 83.6%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects <span class="dot">.</span></h2>
+            <div class="grid-layout projects-grid">
+
+                <!-- Project 1 -->
+                <div class="card glass-card reveal">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>NAVIBUS</h3>
+                            <a href="#" class="link-icon"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <p class="tech-stack">React, Node.js, mongoDB <span class="badge">MERN Stack</span></p>
+                        <p class="desc">Developed a web-based platform to help college students track the live location
+                            of their buses, providing real-time route details, estimated time of arrival (ETA), and
+                            notation for delays or nearby stops. Focused on improving commuter convenience and reducing
+                            wait times through an intuitive and efficient interface.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card glass-card reveal">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Empower-her</h3>
+                            <a href="https://github.com/Varsh-007/Empow-her" class="link-icon"><i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <p class="tech-stack">HTML, CSS, JavaScript <span class="badge">Web Development</span></p>
+                        <p class="desc">A Web platform supporting women through pre- and post menopause. It offers
+                            expert advice, mental and physical health resources, personalized diet and exercise plans,
+                            counseling support, community forums, and personal experience blogs, promoting awareness,
+                            guidance, and holistic well-being for women during this crucial life stage.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card glass-card reveal">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>PLANIT</h3>
+                            <a href="https://github.com/Varsh-007/PLANIT1" class="link-icon"><i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <p class="tech-stack">HTML, CSS, JavaScript, Groq API, Python Flask, SQL <span class="badge">Web
+                                Development</span></p>
+                        <p class="desc">Planit is an AI-powered EdTech platform designed to help students efficiently
+                            manage their study schedules, improve productivity, and maintain mental well-being. With
+                            features like AI-driven scheduling, mind map generation, a mental health chatbot, and a
+                            student community, Planit provides an all-in-one solution for academic success.</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="card glass-card reveal">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>GOVTECH</h3>
+                            <a href="https://github.com/Varsh-007/gov-tech" class="link-icon"><i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <p class="tech-stack">React.js, Node.js, MongoDB, Zoho Catalyst <span class="badge">Govtech
+                                Hackathon</span></p>
+                        <p class="desc">An AI-powered Govt platform that redefines how citizens engage with government
+                            services. Using Zoho Catalyst and smart automation, our solution enhances transparency,
+                            accessibility, and efficiency in public service delivery — blending innovation,
+                            problem-solving, and real-world impact through technology-driven governance.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certifications Section -->
+    <section id="skills" class="section">
+        <div class="container two-col">
+
+            <div class="col-left">
+                <h2 class="section-title">Skills <span class="dot">.</span></h2>
+                <div class="skills-container reveal">
+                    <div class="skill-category">
+                        <h4>Programming Languages</h4>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Languages & Frameworks</h4>
+                        <div class="skill-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">React.js</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Tools & Technologies</h4>
+                        <div class="skill-tags">
+                            <span class="tag">GitHub</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">Canva</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-right">
+                <h2 class="section-title">Certifications <span class="dot">.</span></h2>
+                <div class="certifications reveal">
+                    <div class="cert-item glass-card">
+                        <h4>BIG DATA COMPUTING</h4>
+                        <p>NPTEL</p>
+                    </div>
+                    <div class="cert-item glass-card">
+                        <h4>JavaScript and CSS for beginners</h4>
+                        <p>Udemy <a href="#" class="cert-link"><i class="fas fa-link"></i></a></p>
+                    </div>
+                    <div class="cert-item glass-card">
+                        <h4>Introduction to Frontend Development</h4>
+                        <p>Coursera <a href="#" class="cert-link"><i class="fas fa-link"></i></a></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Achievements & Leadership Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">Achievements & Activities <span class="dot">.</span></h2>
+
+            <div class="achievements-tabs reveal">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-target="competitions">Competitions</button>
+                    <button class="tab-btn" data-target="conferences">Conferences</button>
+                    <button class="tab-btn" data-target="extracurricular">Extra-Curriculars</button>
+                </div>
+
+                <div class="tab-content active" id="competitions">
+                    <div class="activity-item glass-card">
+                        <h4>SIH PITCHING</h4>
+                        <p>Smart India Hackathon (SIH) 2024 Idea Pitching Round Selected. Successfully pitched an
+                            innovative solution and secured selection in the 1st idea pitching round of the Smart India
+                            Hackathon.</p>
+                    </div>
+                    <div class="activity-item glass-card">
+                        <h4>PEC HACKS</h4>
+                        <p>PEC Hackathon Finalist (2024). Ranked among the top 10 teams out of 50 for developing an
+                            innovative tech solution.</p>
+                    </div>
+                    <div class="activity-item glass-card">
+                        <h4>VOID HACKATHON</h4>
+                        <p>Ranked Top 8 overall and Top 2 in domain among competing teams. Worked collaboratively in a
+                            team environment, contributing to ideation, development, and execution.</p>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="conferences">
+                    <div class="activity-item glass-card">
+                        <h4>PAPER PRESENTATION</h4>
+                        <p class="subtitle">Women Empowerment "From Home to Horizon"</p>
+                        <ul class="styled-list">
+                            <li>Presented a research paper highlighting the often unrecognized contribution of
+                                homemakers in driving inclusive growth.</li>
+                            <li>Proposed strategies to empower homemakers through traditional and digital skill
+                                development, fostering financial independence, confidence, and leadership.</li>
+                            <li>Analyzed key challenges including time constraints, cultural barriers, and limited
+                                access to opportunities.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="extracurricular">
+                    <div class="activity-item glass-card">
+                        <h4>BLOCKCHAIN WORKSHOP</h4>
+                        <p>Organized and conducted a session on blockchain in cybersecurity, engaging over 250 students
+                            with in-depth discussions and practical insights (2024).</p>
+                    </div>
+                    <div class="activity-item glass-card">
+                        <h4>TECH CLUB CORE TEAM</h4>
+                        <p>Secretary, CHAT Club. Managing club operations, events, and communications to promote tech
+                            learning and collaboration.</p>
+                    </div>
+                    <div class="activity-item glass-card">
+                        <h4>GENESYS HACKATHON CORE ORGANIZING TEAM</h4>
+                        <p>Played a key role in organizing and executing the Genesys Hackathon as a Core Team Member.
+                            Coordinated end-to-end event operations including participant onboarding, scheduling, and
+                            support.</p>
+                    </div>
+                    <div class="activity-item glass-card">
+                        <h4>TEXUS TECHNICAL LEAD</h4>
+                        <p>Managed and oversaw all technical events conducted within the department. Ensured smooth
+                            execution of events by handling planning, coordination, and real-time issue resolution.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer section">
+        <div class="container">
+            <h2 class="section-title text-center">Let's Connect <span class="dot">.</span></h2>
+            <div class="contact-info glass-card reveal">
+                <p><i class="fas fa-map-marker-alt"></i> 46/6, somasundaram 3rd street, ayanavaram chennai - 23</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/varshini-k-2aa3382b1" class="social-icon"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Varsh-007" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="varshini262005@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Varshini K. Designed with passion.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
